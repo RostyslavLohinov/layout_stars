@@ -1,0 +1,1 @@
+{"mappings":"ACAA","sources":["index.f61fd20b.css","src/style.css"],"sourcesContent":["html, body {\n  box-sizing: border-box;\n  margin: 0;\n  padding: 0;\n}\n/*# sourceMappingURL=index.f61fd20b.css.map */\n","html,\nbody {\n  margin: 0;\n  box-sizing: border-box;\n  padding: 0;\n}\n"],"names":[],"version":3,"file":"index.f61fd20b.css.map"}
